@@ -52,9 +52,27 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Improve Integration Test Framework
 
-Make kimchi suck less: kimchi in our "integration test framework", essentially runs the entire mixnet in a single go process.
+**Task description:** Make kimchi suck less: kimchi in our "integration test framework", essentially runs the entire mixnet in a single go process.
 
 **Potential mentor:** Yawning
+
+### Monitoring
+
+**Task description:** We want our mixnet framework to be useful for research, and at the same time we want mixnet operators to be able to monitor the state of their nodes. It would be cool to think of all the data we can gather for diagnostics purposes, separate them into two categories (sensitive and only for debugging and research purposes vs. public), how to expose and collect that data, and how to feed it into one of these modern monitoring dashboards.
+
+**Potential mentor:** Moritz
+
+### Deployment
+
+**Task description:** Playing with a Katzenpost mix network for testing purposes currently requires fiddling with configuration files spread across multiple machines. We are interested in using a modern deployment management console to make this easier. (nix, ansible, puppet, chef).
+
+**Potential mentor:** Moritz
+
+### Automated Builds
+
+**Task description:** We want the different Katzenpost components to be packaged nicely for various target platforms and distributions.
+
+**Potential mentor:** Moritz
 
 ### Link Layer SCP
 
@@ -64,7 +82,7 @@ Make kimchi suck less: kimchi in our "integration test framework", essentially r
 
 ### Message Queue: Support datasets larger than available system memory
 
-See [core#11](https://github.com/katzenpost/core/issues/11).
+**Task description:** See [core#11](https://github.com/katzenpost/core/issues/11).
 
 **Potential Mentor:** Yawning
 
