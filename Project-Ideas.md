@@ -1,0 +1,46 @@
+![GSoC 2018](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
+
+This is a page showing all proposed ideas for our application for the [Google Summer of Code](https://summerofcode.withgoogle.com/).
+
+# About Katzenpost
+
+Katzenpost is a framework for message anonymization: Its goal is to hide communication metadata from third parties, allowing two parties to communicate securely. This is a specialized area of research, and we expect potential students to be familiar with Mixnets. A good starting point is the [Loopix Anonymity System](https://arxiv.org/pdf/1703.00536.pdf). More reading material can be found in the [Mixbib](https://bib.mixnetworks.org/).
+
+Katzenpost's core components are written in Go. We have experimental bindings for Python and Java/Android.
+
+# "One patch" rule
+
+We require one accepted patch (pull request) from each potential GSoC student, before accepting the student for GSoC participation.
+The reason for this requirement is that you can show us that you have succeeded in building Katzenpost, and that you have understood a little piece of Katzenpost's code and are able to improve it.
+
+Keep in mind that mentoring is about providing guidance to help you solve your task, but we don't have the resources at this point to keep holding your hand. It's important for us to know that you can code and solve technical challenges on your own, while also maintaining a constructive dialogue of relevant design decisions with us.
+
+# Contribution Guidelines
+
+1. Get familiar with our various repositories on [Github](https://www.github.com/katzenpost). If you want help with that, come and ask on [our IRC channel](https://katzenpost.mixnetworks.org/contribute.html)!
+1. Join the [development mailinglist](https://katzenpost.mixnetworks.org/contribute.html).
+1. Fork our code, try kimchi and start contributing (the best part ;) ).
+1. If you have questions ask on the mailinglist, or on IRC.
+1. Open a pull request on Github. We will help with occurring problems and merge your changes back into the main project.
+
+# Google Summer of Code Registration Procedure
+
+1. Have one patch accepted in any of the Katzenpost code repositories.
+1. Lookout for interesting tasks on this page, then choose one you would like to work on. If you have an interesting task of your own in mind, you can also propose your own ideas - if you do, make sure to leave enough time to discuss it with us!
+1. [Apply officially on the Google Summer of Code page](https://summerofcode.withgoogle.com/) (**Registration opens on March 12th 2018**). In your proposal, outline your understanding of the task you picked. This should include a description of the task from your perspective, challenges and design decisions you expect to encounter along the way, and a rough timeline for your implementation ideally based around four milestones (i.e., one every three weeks). Make sure to allocate some time for writing tests and code review!
+
+# Evaluation 
+
+GSoC has two formal evaluation points, at the mid-term and at the end. These evaluations determine if you receive the stipend from Google. In order to receive a pass for the evaluations you will need to show adequate progress toward your project's goals. We have a number of mechanisms to help you meet your goals and get in touch with us and other developers:
+
+* We have a weekly developer meeting on IRC, where all students talk about their last week's progress, challenges and milestones. We will also inform you about our own progress and current plans during this meeting.
+* You need to have a public branch for your code to which you commit regularly. To this end, you will be granted write access to our repository after we accept your first larger pull request.
+* Students are encouraged to track their progress and milestones on our Github issue tracker.
+* You are encouraged to write blog posts for [our website](https://katzenpost.mixnetworks.org/).
+
+Remember: we want you to succeed and we'd like you to stick around. 
+
+# Ideas
+
+This is a list of larger tasks which we have on our roadmap, and which we feel are well suited for GSoC projects. This is not an exhaustive list, if you have a great feature in mind feel free to suggest your own! We are always up for discussion.
+
