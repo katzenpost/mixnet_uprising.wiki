@@ -74,7 +74,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Potential mentor:** Moritz
 
-### Link Layer SCP
+### Link Layer SCTP
 
 **Task description:** Investigate using SCTP with the partial reliability extension as a internal transport. There's advantages to using something like this, but the security aspect of it is non-trivial.
 
