@@ -46,17 +46,17 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Auto-Responders
 
-**Task description:** implementation of auto-responding clients that a provider can offer and announce to the network. See https://github.com/katzenpost/docs/blob/master/drafts/kaetzchen.txt . This project would involve becoming familiar with our other specification documents here https://github.com/katzenpost/docs/tree/master/specs Autoresponding clients which are always online can be used for a variety of purposes such as:
+**Task description:** Implementation of auto-responding clients that a provider can offer and announce to the network. See https://github.com/katzenpost/docs/blob/master/drafts/kaetzchen.txt. This project would involve becoming familiar with our other [https://github.com/katzenpost/docs/tree/master/specs](specification documents). Autoresponding clients which are always online can be used for a variety of purposes such as:
 
-- keyserver
+- keyservers
 - remote message retrieval for stronger location hiding properties (as compared to the Loopix provider model)
-- bulletin board system
+- bulletin board systems and mailing lists
 
 **Potential mentor:** David
 
 ### Improve Integration Test Framework
 
-**Task description:** Make improvements to kimchi, our mix network testing framework which essentially runs the entire mixnet in a single go process. You can find the source code to our kimchi tool here: https://github.com/katzenpost/demotools/tree/master/kimchi Some of the possible improvements would be:
+**Task description:** Make improvements to kimchi, our mix network testing framework which essentially runs the entire mixnet in a single go process. You can find the source code to our kimchi tool at https://github.com/katzenpost/demotools/tree/master/kimchi. Some of the possible improvements would be:
 
 - Make kimchi work well with travis or other integration testing systems. Currently kimchi does not halt unless it receives a control-c from stdin.
 - Add some well defined tests to kimchi.
