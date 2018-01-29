@@ -94,6 +94,12 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Network Simulations with NS-3
 
-**Task description:** Explore network performance and quality of service, resistance to DoS attacks, explore congestion control algorithms, ECN/source quench? prevent congestion collapse?
+**Task description:** ns-2 and ns-3 have been used by network protocol designers for many years. Often, new network protocols or changes to existing protocols are published in an academic paper and accompanied with ns-2 or ns-3 source code of a network simulation. See https://www.nsnam.org/overview/what-is-ns-3/ for more information. Mix network simulations using ns-3 can be used to accomplished a variety of goals such as:
+   - measure network performance
+   - measure quality of service
+   - measure resistance to DoS attacks
+   - observe congestion control algorithms in different scenarios
+   - testing the viability of ECN/source quench
+   - determine if our congestion control algorithm can prevent congestion collapse
 
 **Potential mentor:** David
