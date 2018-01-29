@@ -44,3 +44,38 @@ Remember: we want you to succeed and we'd like you to stick around.
 
 This is a list of larger tasks which we have on our roadmap, and which we feel are well suited for GSoC projects. This is not an exhaustive list, if you have a great feature in mind feel free to suggest your own! We are always up for discussion.
 
+### Auto-Responders
+
+**Task description:** implementation of auto-responding clients that a provider can offer and announce to the network. See https://github.com/katzenpost/docs/blob/master/drafts/kaetzchen.txt .
+
+**Potential mentor:** David
+
+### Improve Integration Test Framework
+
+Make kimchi suck less: kimchi in our "integration test framework", essentially runs the entire mixnet in a single go process.
+
+**Potential mentor:** Yawning
+
+### Link Layer SCP
+
+**Task description:** Investigate using SCTP with the partial reliability extension as a internal transport. There's advantages to using something like this, but the security aspect of it is non-trivial.
+
+**Potential Mentor:** Yawning
+
+### Message Queue: Support datasets larger than available system memory
+
+See [core#11](https://github.com/katzenpost/core/issues/11).
+
+**Potential Mentor:** Yawning
+
+## Alternative Wide Block Ciphers
+
+**Task description:** Investigate alternative wide-block ciphers to [AEZv5](https://eprint.iacr.org/2016/1188). Might not be fast enough because AEZv5 is obnoxiously fast with hardware support, but the decrease in performance may be acceptable for the extra benefits (primarily higher security level).
+
+**Potential mentor:** Yawning
+
+### Network Simulations with NS-3
+
+**Task description:** Explore network performance and quality of service, resistance to DoS attacks, explore congestion control algorithms, ECN/source quench? prevent congestion collapse?
+
+**Potential mentor:** David
