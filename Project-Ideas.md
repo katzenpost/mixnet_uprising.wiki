@@ -1,4 +1,4 @@
-![GSoC 2018](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
+![Katzenpost](https://avatars3.githubusercontent.com/u/29903442?s=90&v=4) ![GSoC 2018](https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png)
 
 This is a page showing all proposed ideas for our application for the [Google Summer of Code](https://summerofcode.withgoogle.com/).
 
