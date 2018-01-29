@@ -1,1 +1,1 @@
-Welcome to the mixnet_uprising wiki!
+* Ideas for [Google Summer of Code](https://github.com/katzenpost/mixnet_uprising/wiki/Project-Ideas)
