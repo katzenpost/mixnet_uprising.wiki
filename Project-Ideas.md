@@ -56,7 +56,11 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Improve Integration Test Framework
 
-**Task description:** Make kimchi suck less: kimchi in our "integration test framework", essentially runs the entire mixnet in a single go process.
+**Task description:** Make improvements to kimchi, our mix network testing framework which essentially runs the entire mixnet in a single go process. You can find the source code to our kimchi tool here: https://github.com/katzenpost/demotools/tree/master/kimchi Some of the possible improvements would be:
+
+- Make kimchi work well with travis or other integration testing systems. Currently kimchi does not halt unless it receives a control-c from stdin.
+- Add some well defined tests to kimchi.
+- Configuration file for kimchi.
 
 **Potential mentor:** Yawning
 
