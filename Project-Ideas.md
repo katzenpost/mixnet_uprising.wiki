@@ -86,7 +86,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Potential Mentor:** Yawning
 
-## Alternative Wide Block Ciphers
+### Alternative Wide Block Ciphers
 
 **Task description:** Investigate alternative wide-block ciphers to [AEZv5](https://eprint.iacr.org/2016/1188). Might not be fast enough because AEZv5 is obnoxiously fast with hardware support, but the decrease in performance may be acceptable for the extra benefits (primarily higher security level).
 
