@@ -46,7 +46,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Auto-Responders
 
-**Task description:** implementation of auto-responding clients that a provider can offer and announce to the network. See https://github.com/katzenpost/docs/blob/master/drafts/kaetzchen.txt . This project would involve becoming familiar with our other specification documents. Autoresponding clients which are always online can be used for a variety of purposes such as:
+**Task description:** implementation of auto-responding clients that a provider can offer and announce to the network. See https://github.com/katzenpost/docs/blob/master/drafts/kaetzchen.txt . This project would involve becoming familiar with our other specification documents here https://github.com/katzenpost/docs/tree/master/specs Autoresponding clients which are always online can be used for a variety of purposes such as:
 
 - keyserver
 - remote message retrieval
