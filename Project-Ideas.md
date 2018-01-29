@@ -84,7 +84,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 ### Link Layer SCTP
 
-Currently we use a noise based cryptographic link layer, that is, the protocol that all the mix network components use communicate with each other. However we our using TCP to transport these noise crypto messages. Using a different transport protocol could be more efficient for a number of reasons include possibly avoiding head-of-line blocking problems by sacrificing some reliability.
+Currently we use a noise based cryptographic link layer (see https://github.com/katzenpost/docs/blob/master/specs/wire-protocol.txt ), that is, the protocol that all the mix network components use communicate with each other. However katzenpost currently uses TCP to transport these wire protocol commands. Using a different transport protocol could be more efficient for a number of reasons include possibly avoiding head-of-line blocking problems by sacrificing some reliability. Partial reliability on the link layer could possibly be acceptable due to our end to end reliability protocol, a Stop and Wait ARQ that the client and the Provider use as specified in https://github.com/katzenpost/docs/blob/master/specs/end_to_end.txt
 
 **Task description:** Investigate using SCTP with the partial reliability extension as a internal transport. There's advantages to using something like this, but the security aspect of it is non-trivial.
 
