@@ -99,7 +99,7 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
    - measure quality of service
    - measure resistance to DoS attacks
    - observe congestion control algorithms in different scenarios
-   - testing the viability of ECN/source quench
+   - testing the viability of using ECN/source quench to pass the congestion information to the client in less time than the round trip time of their forward message. This is significant because normally congestion control algorithms use packet loss as a signal of upstream congestion.
    - determine if our congestion control algorithm can prevent congestion collapse
 
 **Potential mentor:** David
