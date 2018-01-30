@@ -64,6 +64,12 @@ This is a list of larger tasks which we have on our roadmap, and which we feel a
 
 **Potential mentor:** Yawning
 
+### Improve Detection of Broken Network States
+
+**Task description:** Anomalies on the network, like downtimes of mixes, are likely to be detected quickly by _some_ party. The authorities will learn about a class of these problems only around the next epoch. We currently have no design to propagate information about various other failing states (disappearing ACKs, broken loops). Even something as simple as a user's provider disappearing is not something that users (or other providers) can easily learn about. The first step here may be to create a test environment, potentially using our nix packages and nixops, to be able to then mess with the test environment to identify the various failed states a component can be in. Then, we can think about how to propagate that information quicker towards users and/or administrators.
+
+**Potential mentor:** Moritz
+
 ### Monitoring
 
 **Task description:** We want our mixnet framework to be useful for research, and at the same time we want mixnet operators to be able to monitor the state of their nodes. It would be cool to think of all the data we can gather for diagnostics purposes, separate them into two categories (sensitive and only for debugging and research purposes vs. public), how to expose and collect that data, and how to feed it into one of these modern monitoring dashboards.
