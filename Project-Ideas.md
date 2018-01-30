@@ -4,7 +4,7 @@ This is a page showing all proposed ideas for our application for the [Google Su
 
 # About Katzenpost
 
-Katzenpost is a framework for message anonymization: Its goal is to hide communication metadata from third parties, allowing two parties to communicate securely. This is a specialized area of research, and we expect potential students to be familiar with Mixnets. A good starting point is the [Loopix Anonymity System](https://arxiv.org/pdf/1703.00536.pdf). More reading material can be found in the [Mixbib](https://bib.mixnetworks.org/).
+Katzenpost is a framework for message anonymization: Its goal is to hide communication metadata from third parties, allowing two parties to communicate securely. This is a specialized area of research, and we expect potential students to be familiar with Mixnets. A good starting point is the [Loopix Anonymity System paper](https://arxiv.org/pdf/1703.00536.pdf). More reading material can be found in the [Mixbib](https://bib.mixnetworks.org/).
 
 Katzenpost's core components are written in Go. We have experimental bindings for Python and Java/Android.
 
