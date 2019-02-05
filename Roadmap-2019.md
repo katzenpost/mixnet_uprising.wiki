@@ -18,12 +18,14 @@ client api consumers:
 * android messenger client
 * desktop messenger client
 
-mix network operators group
-* community of infrastructure operators
+community building:
+*mix network operators group
+  * community of infrastructure operators
+* application developers group
+  * community of client/service developers
 
-application developers group
-* community of client/service developers
-
-design a specification for group messaging
+specifications:
+* group messaging design
+* forward-secure end-to-end protocol
 
 
