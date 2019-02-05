@@ -25,6 +25,7 @@ community building:
   * community of client/service developers
 
 specifications:
+* client library
 * group messaging design
 * forward-secure end-to-end protocol
 
