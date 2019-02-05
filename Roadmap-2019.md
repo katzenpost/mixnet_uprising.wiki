@@ -8,6 +8,7 @@ tasks from github.com/katzenpost/docs/drafts/priority_tasks.rst:
 * Rustification
   * Sphinx binary compatibility
   * Mix link layer binary compatibility
+  * Client library
   * Mix server implementation
 
 misc tasks:
