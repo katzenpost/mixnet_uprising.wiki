@@ -17,4 +17,10 @@ client api consumers:
 * Measurement client (collecting metrics)
 * android messenger client
 
+mix network operators group
+* community of infrastructure operators
+
+application developers group
+* community of client/service developers
+
 
