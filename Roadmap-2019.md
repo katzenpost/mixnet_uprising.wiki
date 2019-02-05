@@ -29,7 +29,7 @@ specifications:
 * group messaging design
 * forward-secure end-to-end protocol
 * secure client key discovery specification
-  * PANDA for individuals to key exchange
+  * PANDA for individuals to key exchange privately
   * blockchains for public nym-to-key lookup
 
 
