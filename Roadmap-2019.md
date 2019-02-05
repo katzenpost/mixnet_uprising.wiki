@@ -28,5 +28,8 @@ specifications:
 * client library
 * group messaging design
 * forward-secure end-to-end protocol
+* secure client key discovery specification
+  * PANDA for individuals to key exchange
+  * blockchains for public nym-to-key lookup
 
 
