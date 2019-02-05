@@ -9,3 +9,12 @@ tasks from github.com/katzenpost/docs/drafts/priority_tasks.rst:
   * Sphinx binary compatibility
   * Mix link layer binary compatibility
   * Mix server implementation
+
+misc tasks:
+
+client api consumers:
+* Load testing client
+* Measurement client (collecting metrics)
+* android messenger client
+
+
