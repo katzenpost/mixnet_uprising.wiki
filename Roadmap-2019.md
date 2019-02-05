@@ -1,1 +1,11 @@
 Goals and tasks for 2019
+
+tasks from github.com/katzenpost/docs/drafts/priority_tasks.rst:
+* Improve unit testing coverage for mix server and directory authority server
+* Upgrade link layer protocol from New Hope Simple to Kyber
+* Key Agility
+* Client Library
+* Rustification
+  * Sphinx binary compatibility
+  * Mix link layer binary compatibility
+  * Mix server implementation
