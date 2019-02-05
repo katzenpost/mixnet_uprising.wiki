@@ -19,7 +19,7 @@ client api consumers:
 * desktop messenger client
 
 community building:
-*mix network operators group
+* mix network operators group
   * community of infrastructure operators
 * application developers group
   * community of client/service developers
