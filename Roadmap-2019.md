@@ -16,11 +16,14 @@ client api consumers:
 * Load testing client
 * Measurement client (collecting metrics)
 * android messenger client
+* desktop messenger client
 
 mix network operators group
 * community of infrastructure operators
 
 application developers group
 * community of client/service developers
+
+design a specification for group messaging
 
 
