@@ -5,6 +5,7 @@ tasks from github.com/katzenpost/docs/drafts/priority_tasks.rst:
 * Improve unit testing coverage for mix server and directory authority server
 * Upgrade link layer protocol from New Hope Simple to Kyber
 * Key Agility
+* Mix server statistics via Prometheus
 * Client Library
 * Rustification
   * Sphinx binary compatibility
