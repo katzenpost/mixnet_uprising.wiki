@@ -3,8 +3,8 @@ NOTE: Some of these tasks are describe in more detail in this document:
 * https://github.com/katzenpost/docs/drafts/priority_tasks.rst:
 
 
-== Goals and tasks for 2019 ==
-
+Goals and tasks for 2019
+=========================
 
 1. Add minimal working client with C FFI and
 CBOR + HTTP over unix_domain_socket
