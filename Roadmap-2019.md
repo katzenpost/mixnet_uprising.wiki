@@ -16,7 +16,7 @@ mix network protocols to prevent leaking metadata.
 6. Mix Server un-persistent-Sphinx-keys feature addition to our mix server (via new config option)
 8. Research mixnet client design and implementation: write specification documents.
 9. Research mixnet CRDTs.
-10 Research mixnet DHTs.
+10. Research mixnet DHTs.
 11. Upgrade link layer protocol from New Hope Simple to Kyber
 12. Key Agility
 13. Rustification
