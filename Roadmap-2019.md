@@ -24,8 +24,3 @@ mix network protocols to prevent leaking metadata.
   * Mix link layer binary compatibility
   * Client library
   * Mix server implementation
-14. Misc tasks:
-Write more specifications:
-* client library
-* group messaging design
-* forward-secure end-to-end protocol
